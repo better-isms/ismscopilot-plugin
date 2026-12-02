@@ -1,12 +1,12 @@
 # Changelog
 
-## 0.1.9 (2026-11-25)
+## 0.1.9 (2026-12-02)
 
 - The get-started skill and GEMINI.md end with a "No account yet"
   section: a user with no account, or with the connection not set up, may
   ask ISMS Copilot in the browser without an account (Fast mode,
-  5 messages, no personal or client data; compliance questions go to
-  the chat, not to support). It is the only exception to the
+  5 messages per browser every 24 hours, no personal or client data;
+  compliance questions go to the chat, not to support). It is the only exception to the
   skill's no-links rule.
 - ChatGPT is not resubmitted for this: its review rejected links in the
   skill twice (2026-10-22, 2026-11-04). scripts/build-chatgpt-zip.sh builds

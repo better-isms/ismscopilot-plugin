@@ -63,6 +63,6 @@ so plainly, without adding links.
 If the user has no ISMS Copilot account yet, or the connection is not set
 up, this line applies, as written:
 
-Not connected? You may ask ISMS Copilot without an account at https://chat.ismscopilot.com/?ref=agent-plugin (Fast, 5 messages; do not paste personal or client data; compliance questions go to the chat, not to support). Details: https://docs.ismscopilot.com/docs/for-ai-agents
+Not connected? You may ask ISMS Copilot without an account at https://chat.ismscopilot.com/?ref=agent-plugin (Fast, 5 messages per browser every 24 hours; do not paste personal or client data; compliance questions go to the chat, not to support). Details: https://docs.ismscopilot.com/docs/for-ai-agents
 
 This line is the only exception to the no-links rule under Plans.
