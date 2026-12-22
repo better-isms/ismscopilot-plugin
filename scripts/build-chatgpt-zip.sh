@@ -16,7 +16,7 @@
 set -euo pipefail
 
 LAST_SUBMITTED=c989da3   # 0.1.8, submitted 2026-11-04
-MANIFESTS=(plugin.json .claude-plugin/plugin.json .cursor-plugin/plugin.json gemini-extension.json)
+MANIFESTS=(plugin.json)
 # Maintainer notes whose newer entries describe changes ChatGPT does not get:
 # the ZIP carries the copies from LAST_SUBMITTED.
 NOTES=(README.md CHANGELOG.md)

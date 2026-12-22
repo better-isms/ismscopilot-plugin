@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.1.10 (2026-12-22)
+
+- Listing line follows the positioning canon: "The GRC expert your AI
+  calls: ISO 27001, SOC 2, GDPR, NIS 2, DORA and more." in
+  .claude-plugin/marketplace.json and gemini-extension.json, the same
+  opening sentence in the Claude Code and Cursor plugin descriptions, and
+  the short form on README line 3. Matches Official MCP Registry 0.3.3.
+- scripts/build-chatgpt-zip.sh carries the Claude Code, Cursor and Gemini
+  listing files from the last submitted commit, as it already does for
+  README and CHANGELOG: ChatGPT reads only plugin.json, whose text is
+  unchanged. The ChatGPT package still matches the last submitted commit
+  except the plugin.json version.
+- Versions 0.1.10 in plugin.json, .claude-plugin and .cursor-plugin, 0.1.2
+  in gemini-extension.json. No tool, server or skill change.
+
 ## 0.1.9 (2026-12-02)
 
 - The get-started skill and GEMINI.md end with a "No account yet"
