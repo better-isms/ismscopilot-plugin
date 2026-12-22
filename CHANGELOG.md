@@ -6,11 +6,12 @@
   calls: ISO 27001, SOC 2, GDPR, NIS 2, DORA and more." in
   .claude-plugin/marketplace.json and gemini-extension.json, the same
   opening sentence in the Claude Code and Cursor plugin descriptions, and
-  the short form on README line 3. Matches Official MCP Registry 0.3.3.
+  the short form on README line 3. The Official MCP Registry entry gets
+  the same line as version 0.3.3.
 - scripts/build-chatgpt-zip.sh carries the Claude Code, Cursor and Gemini
   listing files from the last submitted commit, as it already does for
-  README and CHANGELOG: ChatGPT reads only plugin.json, whose text is
-  unchanged. The ChatGPT package still matches the last submitted commit
+  README and CHANGELOG: ChatGPT does not read them, and its own
+  plugin.json text is unchanged. The ChatGPT package still matches the last submitted commit
   except the plugin.json version.
 - Versions 0.1.10 in plugin.json, .claude-plugin and .cursor-plugin, 0.1.2
   in gemini-extension.json. No tool, server or skill change.

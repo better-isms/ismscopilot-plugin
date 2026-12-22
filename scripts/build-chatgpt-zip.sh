@@ -20,8 +20,8 @@ MANIFESTS=(plugin.json)
 # Maintainer notes whose newer entries describe changes ChatGPT does not get:
 # the ZIP carries the copies from LAST_SUBMITTED.
 NOTES=(README.md CHANGELOG.md)
-# Listing text for Claude Code, Cursor and Gemini, which ChatGPT does not read
-# (it reads plugin.json): their descriptions follow the positioning canon on
+# Listing text for Claude Code, Cursor and Gemini, which ChatGPT does not read:
+# their descriptions follow the positioning canon on
 # their own, so the ZIP carries the copies from LAST_SUBMITTED.
 OTHER_LISTINGS=(.claude-plugin/marketplace.json .claude-plugin/plugin.json .cursor-plugin/plugin.json gemini-extension.json)
 
