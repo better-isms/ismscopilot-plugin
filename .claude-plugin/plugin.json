@@ -1,8 +1,8 @@
 {
   "name": "ismscopilot",
   "displayName": "ISMS Copilot",
-  "version": "0.1.9",
-  "description": "The compliance specialist your AI calls. Ask ISMS Copilot framework questions and work with your compliance workspaces, documents, memories, company profile and client companies from Claude.",
+  "version": "0.1.10",
+  "description": "The GRC expert your AI calls. Ask ISMS Copilot framework questions and work with your compliance workspaces, documents, memories, company profile and client companies from Claude.",
   "author": {
     "name": "Better ISMS",
     "email": "support@ismscopilot.com",

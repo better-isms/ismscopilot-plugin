@@ -5,8 +5,8 @@
 # only (decision A6 of the logged-out agent access design).
 #
 # Fail-closed: after the strip below, every file must be byte-identical to
-# the last submitted commit (LAST_SUBMITTED), and the four manifests may
-# differ only in their "version" line. Anything else stops the build. When
+# the last submitted commit (LAST_SUBMITTED), and plugin.json may differ
+# only in its "version" line. Anything else stops the build. When
 # a new ChatGPT package is approved and submitted, move LAST_SUBMITTED to
 # that commit in the same pull request.
 #
@@ -16,10 +16,14 @@
 set -euo pipefail
 
 LAST_SUBMITTED=c989da3   # 0.1.8, submitted 2026-11-04
-MANIFESTS=(plugin.json .claude-plugin/plugin.json .cursor-plugin/plugin.json gemini-extension.json)
+MANIFESTS=(plugin.json)
 # Maintainer notes whose newer entries describe changes ChatGPT does not get:
 # the ZIP carries the copies from LAST_SUBMITTED.
 NOTES=(README.md CHANGELOG.md)
+# Listing text for Claude Code, Cursor and Gemini, which ChatGPT does not read:
+# their descriptions follow the positioning canon on
+# their own, so the ZIP carries the copies from LAST_SUBMITTED.
+OTHER_LISTINGS=(.claude-plugin/marketplace.json .claude-plugin/plugin.json .cursor-plugin/plugin.json gemini-extension.json)
 
 ref="${1:-main}"
 version="$(git show "${ref}:plugin.json" | sed -n 's/^  "version": "\(.*\)",$/\1/p')"
@@ -43,7 +47,7 @@ for dir in "$tmp/pkg" "$tmp/base"; do
     perl -0pi -e 's/\n+## No account yet\n.*\z/\n/s' "$f"
   done
 done
-for f in "${NOTES[@]}"; do
+for f in "${NOTES[@]}" "${OTHER_LISTINGS[@]}"; do
   cp "$tmp/base/$f" "$tmp/pkg/$f"
 done
 
