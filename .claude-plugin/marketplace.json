@@ -10,7 +10,7 @@
     {
       "name": "ismscopilot",
       "source": "./",
-      "description": "The compliance specialist your AI calls: ISO 27001, SOC 2, GDPR, NIS 2, DORA and more.",
+      "description": "The GRC expert your AI calls: ISO 27001, SOC 2, GDPR, NIS 2, DORA and more.",
       "homepage": "https://www.ismscopilot.com/mcp",
       "category": "security"
     },
