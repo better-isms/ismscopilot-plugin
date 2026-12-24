@@ -17,7 +17,7 @@ Sign in with your ISMS Copilot account; new users can create one on the sign-in 
 ## What this plugin contains
 
 - One remote MCP server, `ismscopilot`, at `https://account.ismscopilot.com/v1/account/mcp` (Streamable HTTP). The first time a tool runs, your client opens the ISMS Copilot sign-in and consent page (OAuth 2.1). The ISMS Copilot plugin stores no credentials and asks for no API key. Audit prep (beta) asks for a personal access token, kept in Claude Code's credential store.
-- One skill, `get-started`, that tells the assistant what to hand to the specialist and what stays on your machine.
+- Two skills. `get-started` tells the assistant what to hand to the specialist and what stays on your machine. `consult-ismscopilot` (Claude only, tested in Claude Code) tells Claude to ask ISMS Copilot when the work turns to compliance, also when a prompt names no framework. It may ask on its own during compliance work; each question uses your ISMS Copilot plan, and it removes secrets and personal data the question does not need first.
 
 It has no hooks, scripts, commands or local code. It sends data only to the ISMS Copilot server above: whatever the assistant puts into a tool call (questions for the specialist, memories, company context, workspace and document requests, including any excerpt it chooses to quote).
 
@@ -63,6 +63,7 @@ Setup guide: https://docs.ismscopilot.com/docs/agents/connect-any-mcp-client
 - `gemini-extension.json` and `GEMINI.md`: Gemini CLI extension manifest and its context file.
 - `plugin.json` and `mcp.json`: Agent Plugins manifest and server entry for the ChatGPT and Codex plugins directory.
 - `skills/get-started/SKILL.md`: onboarding skill.
+- `claude-code-skills/consult-ismscopilot/SKILL.md`: when to ask ISMS Copilot; only `.claude-plugin/plugin.json` points to it, so Cursor, Gemini CLI and ChatGPT do not load it.
 - The assets folder holds the listing icon.
 - The ChatGPT ZIP is built outside this repository, from a commit of it, without the "No account yet" section, which ChatGPT does not get.
 

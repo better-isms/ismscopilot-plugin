@@ -14,6 +14,13 @@
   settings and kept in Claude Code's credential store, instead of being
   read from a shell variable. README line on the plugin's credentials
   scoped to say so.
+- New skill for Claude Code, consult-ismscopilot: tells Claude when to ask
+  ISMS Copilot, also when a prompt names no framework. Text only: the
+  plugin still has no hooks, scripts or local code. It sits in
+  claude-code-skills/ and only .claude-plugin/plugin.json points to it,
+  so Cursor, Gemini CLI and ChatGPT do not get it. Claude chat and Cowork
+  may load it; it was tested in Claude Code only. The README says it may
+  ask on its own and that each question uses the ISMS Copilot plan.
 - The listing icon is recompressed, pixel for pixel the same.
 - Versions 0.1.11 in plugin.json, .claude-plugin and .cursor-plugin.
   gemini-extension.json stays at 0.1.2. No tool or server change.

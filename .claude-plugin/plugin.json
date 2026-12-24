@@ -21,6 +21,9 @@
     "risk-register",
     "audit-prep"
   ],
+  "skills": [
+    "./claude-code-skills/"
+  ],
   "icon": "./assets/logo.png",
   "documentationUrl": "https://docs.ismscopilot.com/docs/agents/connect-any-mcp-client",
   "supportUrl": "https://docs.ismscopilot.com/docs/getting-started/contact-support-from-the-support-page-91de7",
