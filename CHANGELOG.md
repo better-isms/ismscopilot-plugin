@@ -1,5 +1,30 @@
 # Changelog
 
+## 0.1.11 (2026-12-25)
+
+- Fixes for Anthropic's plugin directory review (decision of 2026-12-10):
+  .gitattributes is removed, since the directory cannot scan a repository
+  whose .gitattributes uses export-ignore. The ChatGPT ZIP build script
+  moves out of this repository, so the package still holds no scripts.
+- .claude-plugin/plugin.json drops the extensions.com.openai block (Claude
+  Code ignores it; plugin.json keeps it for ChatGPT) and gains the listing
+  fields the directory reads: icon, documentationUrl, supportUrl,
+  privacyPolicyUrl and termsOfServiceUrl.
+- Audit prep (beta) 0.1.0-beta.2: the token is entered in the plugin
+  settings and kept in Claude Code's credential store, instead of being
+  read from a shell variable. README line on the plugin's credentials
+  scoped to say so.
+- New skill for Claude Code, consult-ismscopilot: tells Claude when to ask
+  ISMS Copilot, also when a prompt names no framework. Text only: the
+  plugin still has no hooks, scripts or local code. It sits in
+  claude-code-skills/ and only .claude-plugin/plugin.json points to it,
+  so Cursor, Gemini CLI and ChatGPT do not get it. Claude chat and Cowork
+  may load it; it was tested in Claude Code only. The README says it may
+  ask on its own and that each question uses the ISMS Copilot plan.
+- The listing icon is recompressed, pixel for pixel the same.
+- Versions 0.1.11 in plugin.json, .claude-plugin and .cursor-plugin.
+  gemini-extension.json stays at 0.1.2. No tool or server change.
+
 ## 0.1.10 (2026-12-22)
 
 - Listing line follows the positioning canon: "The GRC expert your AI
