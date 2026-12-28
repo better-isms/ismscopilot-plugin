@@ -2,7 +2,7 @@
 name: audit-prep-check
 description: Use before an ISO 27001 internal audit, Stage 1 or Stage 2 audit, or before signing an SoA, risk entry, NC or OFI register, policy or other record an auditor will read. Runs the audit-prep reviewer, which has ISMS Copilot challenge the findings and returns a verified change list. Beta.
 license: MIT
-compatibility: Claude Code with file access to the ISMS documents and an ISMS Copilot personal access token in ISMSCOPILOT_TOKEN.
+compatibility: Claude Code with file access to the ISMS documents and an ISMS Copilot personal access token entered in the plugin settings.
 ---
 
 When the human asks to prepare an ISO 27001 audit or to check records before an auditor reads them:

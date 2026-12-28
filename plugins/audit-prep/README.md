@@ -6,8 +6,9 @@ An ISO 27001 audit-prep reviewer for Claude Code. It reads your ISMS files, has 
 
 ## Install
 
-1. In ISMS Copilot, open Settings, Connected apps, Create token (scope: conversations), and set it in your shell: `export ISMSCOPILOT_TOKEN=pat-isms-...`
-2. In Claude Code: `/plugin marketplace add better-isms/ismscopilot-plugin`, then `/plugin install ismscopilot-audit-prep@ismscopilot`.
+1. In ISMS Copilot, open Settings, Connected apps, Create token (scope: conversations).
+2. In Claude Code: `/plugin marketplace add better-isms/ismscopilot-plugin`, then `/plugin install ismscopilot-audit-prep@ismscopilot`. When you enable the plugin, Claude Code asks for the token and keeps it in its credential store.
+   Upgrading from beta.1: the old shell variable is no longer read; enter the token in /plugin, then remove the variable from your shell.
 3. Ask: "Prepare our Stage 1 audit: check the SoA and the risk register."
 
 Each check uses your ISMS Copilot plan, like any other conversation. When you reach your limit, the reviewer tells you when it resets, gives the upgrade link when ISMS Copilot provides one, and finishes without the check.
